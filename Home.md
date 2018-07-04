@@ -1,5 +1,5 @@
-# Welcome to the Git wiki!
-**Git 版本控制系统**
+# Git 版本控制系统
+**Git**
 
 	由linux创始人莱纳斯创作 -- 两周 C语言编写
 	功能：备份（记录多版本文件的功能）
